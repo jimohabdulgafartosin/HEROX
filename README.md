@@ -25,7 +25,7 @@ Download the latest compiled installers from the Releases page on the right-hand
 
 # Installation & Quick Start
 
-# Windows #Desktop (.exe)
+# Windows Desktop (.exe)
 
 1. Download HEROX-Setup.exe from the latest Release.
 2. Double-click the installer and follow the setup wizard. (If Windows SmartScreen appears, click More info > Run anyway).
