@@ -1,2 +1,53 @@
 # HEROX
-Cross-platform 1D, 2D, and 3D electrical resistivity tomography (ERT) geophysical data interpretation and inversion software for Windows desktop and Android mobile devices (developed at Herojat Geosciences and Techies Nigeria Enterprises ).
+cross-platform geophysical data interpretation and electrical resistivity tomography (ERT) inversion software package capable of performing 1D, 2D, and 3D resistivity modeling and inversion on both desktop PCs and mobile devices.
+Developed by Abdulgafar Tosin Jimoh at Herojat Geosciences and Techies Nigerian Enterprises.
+Availability & Source Code Notice: HEROX is freely available to download and run. This repository serves as the official distribution, documentation, and user-support hub for compiled releases. The underlying source code is proprietary and maintained privately.
+
+# Overview & Key Capabilities
+
+Designed for geophysicists, hydrogeologists, environmental engineers, and academic researchers, HEROX brings field-ready resistivity inversion to mobile devices alongside full desktop processing power:
+
+• Multi-Dimensional Inversion: Supports 1D vertical electrical sounding (VES), 2D profile inversion, and 3D volumetric resistivity inversion.
+
+• Cross-Platform Operation: Run real-time quality control and inversion directly in the field on Android mobile devices, or process large survey datasets on Windows desktop workstations.
+
+• Standard Survey Compatibility: Supports common electrode arrays (Wenner, Schlumberger, Dipole-Dipole, Pole-Dipole, Pole-Pole) and standard apparent resistivity data formats.
+
+• Subsurface Visualization: Interactive 1D sounding curves, 2D pseudosections/inverted model sections, and 3D resistivity volume rendering.
+
+# Downloads
+
+Download the latest compiled installers from the Releases page on the right-hand sidebar, or from the permanent Zenodo Archive:
+
+• Windows Desktop (.exe): Download HEROX-Setup.exe from the latest release assets.
+
+• Android Mobile (.apk): Download HEROX.apk from the latest release assets.
+
+# Installation & Quick Start
+
+# Windows #Desktop (.exe)
+
+1. Download HEROX-Setup.exe from the latest Release.
+2. Double-click the installer and follow the setup wizard. (If Windows SmartScreen appears, click More info > Run anyway).
+3. Launch HEROX from your Desktop or Start Menu.
+
+# Android Mobile (.apk)
+
+1. Download HEROX.apk onto your Android smartphone or tablet.
+2. Open the downloaded .apk file and allow installation from unknown sources if prompted.
+3. Tap Install and open HEROX.
+
+# Benchmark Validation & Comparison
+
+To verify inversion accuracy, HEROX has been benchmarked against industry-standard resistivity inversion software using synthetic and field survey datasets.
+(Drag and drop your comparison .png images directly into this section while editing on GitHub to display side-by-side 1D/2D/3D model correlations).
+
+# How to Cite
+
+If you use HEROX in academic publications, theses, or technical reports, please cite the Zenodo software archive:
+Jimoh, A. T. (2026). HEROX: 1D, 2D, and 3D Electrical Resistivity Geophysical Data Interpretation Software (Version 1.0.0) [Computer software]. Herojat Geosciences and Techies Nigerian Enterprises / Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+
+# Copyright & Support
+
+• Copyright: © 2026 Abdulgafar Tosin Jimoh — Herojat Geosciences and Techies Nigerian Enterprises. All rights reserved. Free to download and use; reverse engineering or unauthorized redistribution is prohibited.
+• Bug Reports & Feature Requests: Please open a ticket in the Issues tab of this repository.
