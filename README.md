@@ -7,13 +7,13 @@ Availability & Source Code Notice: HEROX is freely available to download and run
 
 Designed for geophysicists, hydrogeologists, environmental engineers, and academic researchers, HEROX brings field-ready resistivity inversion to mobile devices alongside full desktop processing power:
 
-• Multi-Dimensional Inversion: Supports 1D vertical electrical sounding (VES), 2D profile inversion, and 3D volumetric resistivity inversion.
+• Multi-Dimensional Inversion: Supports 1D vertical electrical sounding (VES), 2D      profile inversion, and 3D volumetric resistivity inversion.
 
-• Cross-Platform Operation: Run real-time quality control and inversion directly in the field on Android mobile devices, or process large survey datasets on Windows desktop workstations.
+• Cross-Platform Operation: Run real-time quality control and inversion directly in    the field on Android mobile devices, or process large survey datasets on Windows     desktop workstations.
 
-• Standard Survey Compatibility: Supports common electrode arrays (Wenner, Schlumberger, Dipole-Dipole, Pole-Dipole, Pole-Pole) and standard apparent resistivity data formats.
+• Standard Survey Compatibility: Supports common electrode arrays (Wenner,             Schlumberger, Dipole-Dipole, Pole-Dipole, Pole-Pole) and standard apparent           resistivity data formats.
 
-• Subsurface Visualization: Interactive 1D sounding curves, 2D pseudosections/inverted model sections, and 3D resistivity volume rendering.
+• Subsurface Visualization: Interactive 1D sounding curves, 2D                         pseudosections/inverted model sections, and 3D resistivity volume rendering.
 
 # Downloads
 
@@ -28,13 +28,13 @@ Download the latest compiled installers from the Releases page on the right-hand
 # Windows Desktop (.exe)
 
 1. Download HEROX-Setup.exe from the latest Release.
-2. Double-click the installer and follow the setup wizard. (If Windows SmartScreen appears, click More info > Run anyway).
+2. Double-click the installer and follow the setup wizard. (If Windows SmartScreen      appears, click More info > Run anyway).
 3. Launch HEROX from your Desktop or Start Menu.
 
 # Android Mobile (.apk)
 
 1. Download HEROX.apk onto your Android smartphone or tablet.
-2. Open the downloaded .apk file and allow installation from unknown sources if prompted.
+2. Open the downloaded .apk file and allow installation from unknown sources if         prompted.
 3. Tap Install and open HEROX.
 
 # Benchmark Validation & Comparison
@@ -49,5 +49,5 @@ Jimoh, A. T. (2026). HEROX: 1D, 2D, and 3D Electrical Resistivity Geophysical Da
 
 # Copyright & Support
 
-• Copyright: © 2026 Abdulgafar Tosin Jimoh — Herojat Geosciences and Techies Nigerian Enterprises. All rights reserved. Free to download and use; reverse engineering or unauthorized redistribution is prohibited.
+Copyright: © 2026 Abdulgafar Tosin Jimoh — Herojat Geosciences and Techies Nigerian Enterprises. All rights reserved. Free to download and use; reverse engineering or unauthorized redistribution is prohibited.
 • Bug Reports & Feature Requests: Please open a ticket in the Issues tab of this repository.
