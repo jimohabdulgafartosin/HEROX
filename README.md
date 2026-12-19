@@ -8,15 +8,23 @@ Developed at Herojat Geosciences and Techies Nigerian Enterprises by a multidisc
 
 # Overview & Key Capabilities
 
-Designed for geophysicists, hydrogeologists, environmental engineers, and academic researchers, HEROX brings field-ready resistivity inversion to mobile devices alongside full desktop processing power:
+HEROX is a cross-platform geophysical interpretation software package built for geophysicists, hydrogeologists, environmental engineers, and academic researchers. It provides a unified environment for 1D, 2D, and 3D electrical resistivity modeling and inversion across both mobile devices and desktop workstations.
 
-**Multi-Dimensional Inversion:** Supports 1D vertical electrical sounding (VES), 2D profile inversion, and 3D volumetric resistivity inversion.
+**The Problem and Innovation**
 
-**Cross-Platform Operation:** Run real-time quality control and inversion directly in the field on Android mobile devices, or process large survey datasets on Windows desktop workstations.
+Conventional geophysical resistivity packages are restricted to desktop workstations and rely on complex legacy interfaces. This forces survey teams to leave remote field sites before they can verify subsurface models or detect noisy data.
 
-**Standard Survey Compatibility:** Supports common electrode arrays (Wenner,             Schlumberger, Dipole-Dipole, Pole-Dipole, Pole-Pole) and standard apparent           resistivity data formats.
+HEROX eliminates this field-to-office bottleneck by delivering full 1D, 2D, and 3D numerical resistivity inversion natively on mobile devices alongside desktop PCs. It pairs an intuitive, easy-to-operate interactive interface with rigorous geophysical modeling for fast, reliable subsurface interpretation.
 
-**Subsurface Visualization:** Interactive 1D sounding curves, 2D                         pseudosections/inverted model sections, and 3D resistivity volume rendering.
+**Key Capabilities**
+
+**Cross-Platform Field & Office Execution:** Perform real-time data quality control and on-site inversion on Android smartphones and tablets during acquisition, or process high-resolution surveys on Windows workstations.
+
+**Unified Multi-Dimensional Engine:** Integrates 1D vertical electrical sounding (VES), 2D profile inversion, and 3D volumetric resistivity modeling within a single application.
+
+**Intuitive Interactive Workflow:** Replaces rigid configuration menus with a clean, easy-to-operate interface, automated layer boundary detection, and interactive subsurface visualization.
+
+**Broad Array & Format Compatibility:** Supports standard electrode configurations (Wenner, Schlumberger, Dipole–Dipole, Pole–Dipole, Pole–Pole) and imports/exports standard apparent resistivity survey data formats.
 
 # Downloads
 
