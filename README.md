@@ -7,21 +7,21 @@ Availability & Source Code Notice: HEROX is freely available to download and run
 
 Designed for geophysicists, hydrogeologists, environmental engineers, and academic researchers, HEROX brings field-ready resistivity inversion to mobile devices alongside full desktop processing power:
 
-• Multi-Dimensional Inversion: Supports 1D vertical electrical sounding (VES), 2D      profile inversion, and 3D volumetric resistivity inversion.
+**Multi-Dimensional Inversion:** Supports 1D vertical electrical sounding (VES), 2D profile inversion, and 3D volumetric resistivity inversion.
 
-• Cross-Platform Operation: Run real-time quality control and inversion directly in    the field on Android mobile devices, or process large survey datasets on Windows     desktop workstations.
+**Cross-Platform Operation:** Run real-time quality control and inversion directly in the field on Android mobile devices, or process large survey datasets on Windows desktop workstations.
 
-• Standard Survey Compatibility: Supports common electrode arrays (Wenner,             Schlumberger, Dipole-Dipole, Pole-Dipole, Pole-Pole) and standard apparent           resistivity data formats.
+**Standard Survey Compatibility:** Supports common electrode arrays (Wenner,             Schlumberger, Dipole-Dipole, Pole-Dipole, Pole-Pole) and standard apparent           resistivity data formats.
 
-• Subsurface Visualization: Interactive 1D sounding curves, 2D                         pseudosections/inverted model sections, and 3D resistivity volume rendering.
+**Subsurface Visualization:** Interactive 1D sounding curves, 2D                         pseudosections/inverted model sections, and 3D resistivity volume rendering.
 
 # Downloads
 
 Download the latest compiled installers from the Releases page on the right-hand sidebar, or from the permanent Zenodo Archive:
 
-• Windows Desktop (.exe): Download HEROX-Setup.exe from the latest release assets.
+**Windows Desktop (.exe):** Download HEROX-Setup.exe from the latest release assets.
 
-• Android Mobile (.apk): Download HEROX.apk from the latest release assets.
+**Android Mobile (.apk):** Download HEROX.apk from the latest release assets.
 
 # Installation & Quick Start
 
@@ -37,6 +37,25 @@ Download the latest compiled installers from the Releases page on the right-hand
 2. Open the downloaded .apk file and allow installation from unknown sources if         prompted.
 3. Tap Install and open HEROX.
 
+
+# Methodology and Numerical Framework
+
+HEROX combines analytical layered earth modeling with deterministic numerical inversion across one dimensional vertical electrical sounding (VES) and two and three dimensional electrical resistivity tomography (ERT) survey configurations. (Full mathematical derivations and parameter definitions are provided in the accompanying Technical Documentation PDF in the Releases and Zenodo archive).
+
+# 1. One Dimensional VES Engine
+
+**Data Reduction and Conditioning:** Converts Full and Half Schlumberger field         resistance measurements into apparent resistivity using exact analytical geometric   factors, applying clutch point averaging across overlapping potential electrode      expansions and three point moving average log slope filtering for initial layer      boundary detection.
+
+**Forward Modeling and Inversion:** Computes synthetic sounding curves via recursive   Pekeris layered earth transforms coupled with linear digital filtering, optimizing   layer resistivities and thicknesses by minimizing mean squared logarithmic misfit    (RMS %).
+
+# 2. Two and Three Dimensional Profile and Volumetric ERT Engine
+
+**Survey Geometry and Discretization:** Supports Wenner, Dipole Dipole, Wenner         Schlumberger, Pole Pole, and Pole Dipole configurations with automated pseudodepth   mapping and logarithmic spatial resistivity interpolation.
+
+**Forward Solver and Sensitivity Analysis:** Evaluates predicted subsurface responses using a 2.5D finite volume numerical forward solver (extended to 3D for volumetric   grids) alongside adjoint sensitivity calculations to assemble the Jacobian matrix.
+
+**Regularized Optimization:** Reconstructs stable subsurface models via iterative,     smoothness constrained least squares inversion, utilizing Cholesky based matrix      solvers to minimize a Tikhonov regularized objective function evaluated by           logarithmic RMS error.
+
 # Benchmark Validation & Comparison
 
 To verify inversion accuracy, HEROX has been benchmarked against industry-standard resistivity inversion software using synthetic and field survey datasets.
@@ -45,7 +64,7 @@ To verify inversion accuracy, HEROX has been benchmarked against industry-standa
 # How to Cite
 
 If you use HEROX in academic publications, theses, or technical reports, please cite the Zenodo software archive:
-Jimoh, A. T. (2026). HEROX: 1D, 2D, and 3D Electrical Resistivity Geophysical Data Interpretation Software (Version 1.0.0) [Computer software]. Herojat Geosciences and Techies Nigerian Enterprises / Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+Jimoh, A. T., Olatunji, S., & Modibo, D. J. (2026). HEROX: 1D, 2D, and 3D Electrical Resistivity Geophysical Data Interpretation Software (Version 1.0.0) [Computer software]. Herojat Geosciences and Techies Nigerian Enterprises / Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
 
 # Copyright & Support
 
