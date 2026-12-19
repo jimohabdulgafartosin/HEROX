@@ -28,13 +28,13 @@ Download the latest compiled installers from the Releases page on the right-hand
 
 # Installation & Quick Start
 
-# Windows Desktop (.exe)
+**Windows Desktop (.exe)**
 
 1. Download HEROX-Setup.exe from the latest Release.
 2. Double-click the installer and follow the setup wizard. (If Windows SmartScreen      appears, click More info > Run anyway).
 3. Launch HEROX from your Desktop or Start Menu.
 
-# Android Mobile (.apk)
+**Android Mobile (.apk)**
 
 1. Download HEROX.apk onto your Android smartphone or tablet.
 2. Open the downloaded .apk file and allow installation from unknown sources if         prompted.
