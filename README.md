@@ -1,14 +1,12 @@
 # Introduction & Team Attribution
 
-HEROX is a cross-platform geophysical data interpretation and electrical resistivity tomography (ERT) inversion software package capable of performing 1D, 2D, and 3D resistivity modeling and inversion on both desktop PCs and mobile devices.
+HEROX is a cross-platform geophysical interpretation software package built for geophysicists, hydrogeologists, environmental engineers, and academic researchers. It provides a unified environment for 1D, 2D, and 3D electrical resistivity modeling and inversion across both mobile devices and desktop workstations.
 
 Developed at Herojat Geosciences and Techies Nigerian Enterprises by a multidisciplinary research and engineering team led by Abdulgafar Tosin Jimoh (Lead Developer & Principal Researcher), alongside Prof. Saminu Olatunji (Professor of Applied Geophysics, Department of Geophysics, University of Ilorin) and Dotial Jamiu Modibo.
 
 **Availability & Source Code Notice:** HEROX is freely available to download and run. This repository serves as the official distribution, documentation, and user-support hub for compiled releases. The underlying source code is proprietary and maintained privately.
 
 # Overview & Key Capabilities
-
-HEROX is a cross-platform geophysical interpretation software package built for geophysicists, hydrogeologists, environmental engineers, and academic researchers. It provides a unified environment for 1D, 2D, and 3D electrical resistivity modeling and inversion across both mobile devices and desktop workstations.
 
 **The Problem and Innovation**
 
