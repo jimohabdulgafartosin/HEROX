@@ -135,7 +135,7 @@ To verify numerical inversion accuracy and subsurface structural fidelity,**HERO
 # How to Cite
 
 If you use HEROX in academic publications, theses, or technical reports, please cite the Zenodo software archive:
-Jimoh, A. T., Olatunji, S., & Modibo, D. J. (2026). HEROX: 1D, 2D, and 3D Electrical Resistivity Geophysical Data Interpretation Software (Version 1.0.0) [Computer software]. Herojat Geosciences and Techies Nigerian Enterprises / Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+Jimoh, A. T., Olatunji, S., & Modibo, D. J. (2026). HEROX: 1D, 2D, and 3D Electrical Resistivity Geophysical Data Interpretation Software (Version 1.0.0) [Computer software]. Herojat Geosciences and Techies Nigerian Enterprises / Zenodo. https://doi.org/10.5281/zenodo.2540121
 
 # Copyright & Support
 
